@@ -6,16 +6,16 @@
     "source": "columbia",
     "operating_hours": "Breakfast: 9:30 a.m. - 11:00 a.m. | Lunch: 11:00 a.m. - 2:30 p.m. | Dinner: 5:00 p.m. - 9:00 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:20.602238-05:00"
+    "scraped_at": "2026-12-08T08:45:16.757465-05:00"
   },
   {
     "name": "Ferris Booth Commons",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "columbia",
     "operating_hours": "Mon - Fri: 7:30 a.m. - 8:00 p.m. | Sat: 9:00 a.m. - 8:00 p.m. | Sun: 10:00 a.m. - 2:00 p.m., 4:00 - 8:00 p.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:21.602450-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:17.757704-05:00"
   },
   {
     "name": "Grace Dodge",
@@ -24,7 +24,7 @@
     "source": "columbia",
     "operating_hours": "Mon - Thu: 11:00 a.m. - 7:30 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:22.602681-05:00"
+    "scraped_at": "2026-12-08T08:45:18.757954-05:00"
   },
   {
     "name": "Faculty House 2nd Floor",
@@ -33,7 +33,7 @@
     "source": "columbia",
     "operating_hours": "Mon - Thu: 11:00 a.m. - 2:30 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:23.602869-05:00"
+    "scraped_at": "2026-12-08T08:45:19.758221-05:00"
   },
   {
     "name": "Fac Shack",
@@ -42,7 +42,7 @@
     "source": "columbia",
     "operating_hours": "Mon - Thu: 12:00 p.m. - 8:00 p.m. | Sun: 3:00 p.m. - 8:00 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:24.603079-05:00"
+    "scraped_at": "2026-12-08T08:45:20.758479-05:00"
   },
   {
     "name": "Chef Mike's",
@@ -51,7 +51,7 @@
     "source": "columbia",
     "operating_hours": "Mon - Fri: 10:30 a.m. - 10:00 p.m. | Sat: 11:00 a.m. - 7:00 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:25.603294-05:00"
+    "scraped_at": "2026-12-08T08:45:21.758785-05:00"
   },
   {
     "name": "Johnny's",
@@ -60,7 +60,7 @@
     "source": "columbia",
     "operating_hours": "Mon - Wed: 11:00 a.m. - 2:30 p.m. | Thu - Fri: 11:00 a.m. - 2:30 p.m. & 7:00 p.m. - 11:00 p.m. | Sat: 7:00 p.m. - 11:00 p.m. | Sun: 6:00 p.m. - 10:00 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:26.603504-05:00"
+    "scraped_at": "2026-12-08T08:45:22.759020-05:00"
   },
   {
     "name": "JJ's Place",
@@ -69,61 +69,689 @@
     "source": "columbia",
     "operating_hours": "Open daily 12:00 p.m. - 10:00 a.m.",
     "is_open": true,
-    "scraped_at": "2026-12-07T07:17:27.603715-05:00"
+    "scraped_at": "2026-12-08T08:45:23.759290-05:00"
   },
   {
     "name": "Blue Java Butler",
-    "meals": [],
-    "status": "closed",
+    "meals": [
+      {
+        "meal_type": "All Day",
+        "time": "Monday - Thursday, 8 a.m. - 12 a.m. | Friday - Sunday, 9 a.m. - 9 p.m.",
+        "stations": [
+          {
+            "station": "Menu",
+            "items": [
+              {
+                "name": "Hot Espresso Beverages",
+                "description": "Lattes, cappuccinos, americanos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Espresso Beverages",
+                "description": "Iced lattes, iced cappuccinos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Coffee",
+                "description": "Cold brewed iced coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Hot Brewed Coffee",
+                "description": "Fresh hot coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Cold Brew Coffee",
+                "description": "Slow-steeped cold brew",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Paninis",
+                "description": "Assorted grilled paninis",
+                "allergens": [
+                  "Gluten",
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Republic of Tea",
+                "description": "Premium tea selection",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Specialty Teas",
+                "description": "Assorted specialty teas",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Muffins",
+                "description": "Various muffin flavors",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Assorted Pastries",
+                "description": "Fresh baked pastries",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Chilled Drinks",
+                "description": "Bottled beverages and juices",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Fruit",
+                "description": "Fresh fruit cups",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan",
+                  "Gluten Free"
+                ]
+              },
+              {
+                "name": "Assorted Snacks",
+                "description": "Grab and go snacks",
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "open",
     "source": "columbia",
     "operating_hours": "Monday - Thursday, 8 a.m. - 12 a.m. | Friday - Sunday, 9 a.m. - 9 p.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.603931-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:24.759571-05:00"
   },
   {
     "name": "Blue Java Uris",
-    "meals": [],
-    "status": "closed",
+    "meals": [
+      {
+        "meal_type": "All Day",
+        "time": "Monday - Friday: 8:00 a.m. - 5:30 p.m.",
+        "stations": [
+          {
+            "station": "Menu",
+            "items": [
+              {
+                "name": "Hot Espresso Beverages",
+                "description": "Lattes, cappuccinos, americanos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Espresso Beverages",
+                "description": "Iced lattes, iced cappuccinos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Coffee",
+                "description": "Cold brewed iced coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Hot Brewed Coffee",
+                "description": "Fresh hot coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Cold Brew Coffee",
+                "description": "Slow-steeped cold brew",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Paninis",
+                "description": "Assorted grilled paninis",
+                "allergens": [
+                  "Gluten",
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Republic of Tea",
+                "description": "Premium tea selection",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Muffins",
+                "description": "Various muffin flavors",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Assorted Pastries",
+                "description": "Fresh baked pastries",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Chilled Drinks",
+                "description": "Bottled beverages and juices",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Fruit",
+                "description": "Fresh fruit cups",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan",
+                  "Gluten Free"
+                ]
+              },
+              {
+                "name": "Assorted Snacks",
+                "description": "Grab and go snacks",
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "open",
     "source": "columbia",
     "operating_hours": "Monday - Friday: 8:00 a.m. - 5:30 p.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.603959-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:24.759600-05:00"
   },
   {
     "name": "Blue Java Mudd",
-    "meals": [],
-    "status": "closed",
+    "meals": [
+      {
+        "meal_type": "All Day",
+        "time": "Monday - Friday: 8:00 a.m. - 11:00 a.m.",
+        "stations": [
+          {
+            "station": "Menu",
+            "items": [
+              {
+                "name": "Hot Espresso Beverages",
+                "description": "Lattes, cappuccinos, americanos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Espresso Beverages",
+                "description": "Iced lattes, iced cappuccinos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Coffee",
+                "description": "Cold brewed iced coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Hot Brewed Coffee",
+                "description": "Fresh hot coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Cold Brew Coffee",
+                "description": "Slow-steeped cold brew",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Paninis",
+                "description": "Assorted grilled paninis",
+                "allergens": [
+                  "Gluten",
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Republic of Tea",
+                "description": "Premium tea selection",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Muffins",
+                "description": "Various muffin flavors",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Assorted Pastries",
+                "description": "Fresh baked pastries",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Chilled Drinks",
+                "description": "Bottled beverages and juices",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Fruit",
+                "description": "Fresh fruit cups",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan",
+                  "Gluten Free"
+                ]
+              },
+              {
+                "name": "Assorted Snacks",
+                "description": "Grab and go snacks",
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "open",
     "source": "columbia",
     "operating_hours": "Monday - Friday: 8:00 a.m. - 11:00 a.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.603974-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:24.759610-05:00"
   },
   {
     "name": "Blue Java Everett",
-    "meals": [],
-    "status": "closed",
+    "meals": [
+      {
+        "meal_type": "All Day",
+        "time": "Monday - Thursday, 8:00 a.m. - 7:30 p.m. | Friday, 8:00 a.m. - 2:30 p.m.",
+        "stations": [
+          {
+            "station": "Menu",
+            "items": [
+              {
+                "name": "Hot Espresso Beverages",
+                "description": "Lattes, cappuccinos, americanos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Espresso Beverages",
+                "description": "Iced lattes, iced cappuccinos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Coffee",
+                "description": "Cold brewed iced coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Hot Brewed Coffee",
+                "description": "Fresh hot coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Cold Brew Coffee",
+                "description": "Slow-steeped cold brew",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Paninis",
+                "description": "Assorted grilled paninis",
+                "allergens": [
+                  "Gluten",
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Republic of Tea",
+                "description": "Premium tea selection",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Muffins",
+                "description": "Various muffin flavors",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Assorted Pastries",
+                "description": "Fresh baked pastries",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Chilled Drinks",
+                "description": "Bottled beverages and juices",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Fruit",
+                "description": "Fresh fruit cups",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan",
+                  "Gluten Free"
+                ]
+              },
+              {
+                "name": "Assorted Snacks",
+                "description": "Grab and go snacks",
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "open",
     "source": "columbia",
     "operating_hours": "Monday - Thursday, 8:00 a.m. - 7:30 p.m. | Friday, 8:00 a.m. - 2:30 p.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.603987-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:24.759619-05:00"
   },
   {
     "name": "Lenfest Cafe",
-    "meals": [],
-    "status": "closed",
+    "meals": [
+      {
+        "meal_type": "All Day",
+        "time": "Monday - Thursday: 8:00 a.m. - 6:30 p.m. | Friday: 8:00 a.m. - 3:00 p.m.",
+        "stations": [
+          {
+            "station": "Menu",
+            "items": [
+              {
+                "name": "Hot Espresso Beverages",
+                "description": "Lattes, cappuccinos, americanos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Coffee",
+                "description": "Cold brewed iced coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Hot Brewed Coffee",
+                "description": "Fresh hot coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Sandwiches",
+                "description": "Fresh made sandwiches",
+                "allergens": [
+                  "Gluten"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Salads",
+                "description": "Fresh salads",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Assorted Pastries",
+                "description": "Fresh baked pastries",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Chilled Drinks",
+                "description": "Bottled beverages and juices",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Snacks",
+                "description": "Grab and go snacks",
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "open",
     "source": "columbia",
     "operating_hours": "Monday - Thursday: 8:00 a.m. - 6:30 p.m. | Friday: 8:00 a.m. - 3:00 p.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.604002-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:24.759670-05:00"
   },
   {
     "name": "Robert F. Smith",
-    "meals": [],
-    "status": "closed",
+    "meals": [
+      {
+        "meal_type": "All Day",
+        "time": "Monday - Thursday, 8 a.m. - 4:30 p.m. | Friday, 8 a.m. - 4 p.m.",
+        "stations": [
+          {
+            "station": "Menu",
+            "items": [
+              {
+                "name": "Hot Espresso Beverages",
+                "description": "Lattes, cappuccinos, americanos",
+                "allergens": [
+                  "Dairy"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Iced Coffee",
+                "description": "Cold brewed iced coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Hot Brewed Coffee",
+                "description": "Fresh hot coffee",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Sandwiches",
+                "description": "Fresh made sandwiches",
+                "allergens": [
+                  "Gluten"
+                ],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Salads",
+                "description": "Fresh salads",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Assorted Pastries",
+                "description": "Fresh baked pastries",
+                "allergens": [
+                  "Gluten",
+                  "Eggs",
+                  "Dairy"
+                ],
+                "dietary_prefs": [
+                  "Vegetarian"
+                ]
+              },
+              {
+                "name": "Chilled Drinks",
+                "description": "Bottled beverages and juices",
+                "allergens": [],
+                "dietary_prefs": [
+                  "Vegan"
+                ]
+              },
+              {
+                "name": "Assorted Snacks",
+                "description": "Grab and go snacks",
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "status": "open",
     "source": "columbia",
     "operating_hours": "Monday - Thursday, 8 a.m. - 4:30 p.m. | Friday, 8 a.m. - 4 p.m.",
-    "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.604016-05:00"
+    "is_open": true,
+    "scraped_at": "2026-12-08T08:45:24.759682-05:00"
   },
   {
     "name": "Chef Don's Pizza Pi",
@@ -132,7 +760,7 @@
     "source": "columbia",
     "operating_hours": "Monday - Friday, 11:30 a.m. - 7:00 p.m.",
     "is_open": false,
-    "scraped_at": "2026-12-07T07:17:28.604027-05:00"
+    "scraped_at": "2026-12-08T08:45:24.759690-05:00"
   },
   {
     "name": "104West!",
@@ -145,7 +773,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Cream of Mushroom Soup",
+                "name": "Cornell Tomato Bisque",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -162,19 +790,19 @@
                 "dietary_prefs": []
               },
               {
+                "name": "Lentil & Couscous Salad",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Tuna Salad",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
                 "name": "Fresh Cut Fruit",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Tabbouleh",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Egg Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -185,13 +813,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Tofu & Vegetable Noodle Stir Fry",
+                "name": "Macaroni & Cheese",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Wok Vegetables & Meatless Chick'n",
+                "name": "Meatless Crispy Tempura Nuggets",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -202,19 +830,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Vegetable & Egg Fried Rice",
+                "name": "French Fries",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fresh Sugar Snap Peas",
+                "name": "Sauteed Green Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Eggplant",
+                "name": "Carrots Roasted in Olive Oil",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -225,13 +853,7 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Kosher Egg & Cheese Bagel Sandwich",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Southwest Bean Quesadillas",
+                "name": "Grilled Cheese Sandwich",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -275,13 +897,13 @@
             "station": "Desserts",
             "items": [
               {
-                "name": "Vegan Oatmeal Cranberry Cookie",
+                "name": "Chocolate Chip Cookies",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fresh Baked Cookies",
+                "name": "Vegan Oatmeal Cranberry Cookie",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -304,7 +926,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Egg Drop Soup",
+                "name": "Cornell Vegetarian Minestrone Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -321,7 +943,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Tabbouleh",
+                "name": "Lentil & Couscous Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -333,7 +955,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Egg Salad",
+                "name": "Tuna Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -344,13 +966,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Tofu & Vegetable Noodle Stir Fry",
+                "name": "Lentil & Butternut Stew",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sweet & Sour Chicken",
+                "name": "Beef & Mushroom Stew",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -361,19 +983,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Simply Steamed Baby Carrots",
+                "name": "Simply Steamed Corn",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Snow Peas",
+                "name": "Sauteed Green Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Basmati Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -384,31 +1006,7 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Grilled Beef Franks",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "French Fries",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Creamy Traditional Coleslaw",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Yellow Onion",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sweet Relish",
+                "name": "Chicken Quesadilla",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -460,15 +1058,15 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:30.812478-05:00"
+    "scraped_at": "2026-12-08T08:45:26.328144-05:00"
   },
   {
     "name": "Amit Bhatia Libe Caf\u00e9",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:30.912635-05:00"
+    "scraped_at": "2026-12-08T08:45:26.428407-05:00"
   },
   {
     "name": "Atrium Caf\u00e9",
@@ -476,15 +1074,15 @@
     "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.012802-05:00"
+    "scraped_at": "2026-12-08T08:45:26.528695-05:00"
   },
   {
     "name": "Bear Necessities Grill & C-Store",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.112969-05:00"
+    "scraped_at": "2026-12-08T08:45:26.628927-05:00"
   },
   {
     "name": "Becker House Dining Room",
@@ -497,7 +1095,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Jamaican Coconut Breakfast Porridge",
+                "name": "Oatmeal with Brown Sugar & Raisins",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -619,19 +1217,42 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Buttermilk Biscuit",
+                "name": "Scrambled Tofu",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cheese Grits",
+                "name": "Western Scrambled Egg Whites",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chipotle Sausage Gravy",
+                "name": "Steamed Fresh Broccoli",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Roasted Mushrooms",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          },
+          {
+            "station": "Grill",
+            "items": [
+              {
+                "name": "Ranchero Breakfast Bar",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "4.5\" Flour Tortilla",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -643,60 +1264,31 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Kale, Quinoa & Chickpeas",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Grill",
-            "items": [
-              {
-                "name": "Pancake Bar with Fruit Toppings & Syrups",
+                "name": "Ranchero Pepper Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pancake Batter",
+                "name": "Vegan Refried Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Blueberry Pie Filling",
+                "name": "Yellow Cheddar Cheese",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fontana Caramel Sauce",
+                "name": "Chili Lime Crema",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sliced Banana",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Rainbow Confetti Sprinkles",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Maple Flavored Pancake Syrup",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fried Potato Puffs",
+                "name": "Pork Breakfast Sausage",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -706,6 +1298,12 @@
           {
             "station": "Specialty Station",
             "items": [
+              {
+                "name": "Thai Green Curry Chicken & Jasmine Rice",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
               {
                 "name": "Create Your Own Waffle",
                 "description": null,
@@ -752,7 +1350,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Chickpea Provencale Soup",
+                "name": "Vegan Tomato Bisque",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -905,19 +1503,31 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Stewed Bean & Vegetable Pasta",
+                "name": "BBQ Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Vegan Shredded Mozzarella",
+                "name": "BBQ Tofu Sandwich",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Unbreaded Baked Chicken Parmesan",
+                "name": "Mini Kaiser Dinner Roll",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Classic Creamy Coleslaw",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sliced Kosher Dill Pickles",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -928,13 +1538,13 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Bread Sticks",
+                "name": "Sweet Potato Fries",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Herb Roasted Carrots & Mushrooms",
+                "name": "Oven Roasted Brussel Sprouts",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -951,265 +1561,37 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Vietnamese Pho Beef",
+                "name": "Korean BBQ Pulled Pork Sandwich",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sesame Marinated Tofu",
+                "name": "Baguette",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pad Thai Rice Noodle",
+                "name": "Steamed Jasmine Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fresh Thai Basil",
+                "name": "Cucumber Sesame Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Yellow Onion",
+                "name": "Kimchi",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sambal Chili Sauce",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fried Onions",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Bean Sprouts",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Napa Cabbage",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Green Onion",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Hoisin Sauce",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Specialty Station",
-            "items": [
-              {
-                "name": "Create Your Own Waffle",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Beverage",
-            "items": [
-              {
-                "name": "Hot & Cold Beverage Service",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Dessert",
-            "items": [
-              {
-                "name": "Assorted Pastries",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cornell Dairy Ice Cream Bar",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "meal_type": "Late Lunch",
-        "time": "2:00 PM - 3:30 PM",
-        "stations": [
-          {
-            "station": "Soup",
-            "items": [
-              {
-                "name": "Chef's Choice Soup",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Fruit & Yogurt Bar",
-            "items": [
-              {
-                "name": "Fresh Fruit Slices",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Whole Fruit",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Apple Cinnamon Overnight Oats",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cornell Dairy Yogurt",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sliced Peaches in Juice",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Applesauce",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cottage Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Salad",
-            "items": [
-              {
-                "name": "Healthy Style Salad Station",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "House Dressing",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "House Honey Balsamic Vinaigrette",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Housemade Ranch Dressing",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Honey Dijon Mustard Dressing",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Roasted Tomato Vinaigrette",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Tuna Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Egg Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sesame Marinated Tofu",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Crumbled Feta Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Simply Roasted Beets",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Traditional Hummus",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Kale, Mandarin Orange & Tahini Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Broccoli Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cucumber Tomato Salad",
+                "name": "Asian Sesame Ginger Noodle Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1265,7 +1647,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Split Pea Soup",
+                "name": "Cornell Egg Drop Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1412,13 +1794,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Chana Masala",
+                "name": "Wheat Seitan Stew",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chicken Curry",
+                "name": "Chinese BBQ Pork",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1429,19 +1811,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Bok Choy",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Asparagus",
+                "name": "Fossalia - Ethiopian Green Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Beets with Kale & Balsamic",
+                "name": "Scrambled Eggs, Oyster Sauce & Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1452,49 +1834,31 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Crispy Fried Haddock Sandwich",
+                "name": "Golden BBQ Chicken Drumsticks",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Hamburger Roll",
+                "name": "Buffalo Chicken Drumsticks",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Shredded Lettuce",
+                "name": "Buttermilk Biscuit",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sliced Tomato",
+                "name": "Classic Creamy Coleslaw",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Tartar Sauce",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "White American Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sliced Kosher Dill Pickles",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "French Fries",
+                "name": "Chiplote Gravy",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1505,19 +1869,7 @@
             "station": "Specialty Station",
             "items": [
               {
-                "name": "Contigo 1lb WCorn Triangle",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Salsa Medium Tomato",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cheddar Cheese Sauce",
+                "name": "Fruit Smoothies",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1570,7 +1922,7 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.213317-05:00"
+    "scraped_at": "2026-12-08T08:45:26.729314-05:00"
   },
   {
     "name": "Big Red Barn",
@@ -1578,7 +1930,7 @@
     "status": "closed",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.313470-05:00"
+    "scraped_at": "2026-12-08T08:45:26.829499-05:00"
   },
   {
     "name": "Bus Stop Bagels",
@@ -1586,15 +1938,15 @@
     "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.413643-05:00"
+    "scraped_at": "2026-12-08T08:45:26.929764-05:00"
   },
   {
     "name": "Caf\u00e9 Jennie",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.513800-05:00"
+    "scraped_at": "2026-12-08T08:45:27.029978-05:00"
   },
   {
     "name": "College of Veterinary Medicine Caf\u00e9",
@@ -1602,7 +1954,7 @@
     "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.613956-05:00"
+    "scraped_at": "2026-12-08T08:45:27.130219-05:00"
   },
   {
     "name": "Cook House Dining Room",
@@ -1615,7 +1967,13 @@
             "station": "Special",
             "items": [
               {
-                "name": "Strawberry Banana Smoothie",
+                "name": "Marinara Pasta Sauce",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Gourmet Cheesy Garlic Bread",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1626,13 +1984,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Chicken Noodle Soup",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Allergy Friendly Items",
+                "name": "Broccoli Cheddar Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1678,7 +2030,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Chef's Choice Salad",
+                "name": "Hard Boiled Eggs",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1690,7 +2042,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Hard Boiled Eggs",
+                "name": "Chef's Choice Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1707,13 +2059,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Fried Tofu with Pineapple & Chili Flakes",
+                "name": "BBQ Tofu with Smoked Tomatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Huli Huli Chicken Thigh",
+                "name": "Honey Mustard Baked Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1724,19 +2076,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Brown Rice Pilaf",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Onion, Peppers & Zucchini",
+                "name": "Green Beans with Roasted Garlic",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Huli Huli Cauliflower",
+                "name": "Steamed Cauliflower",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1747,13 +2099,19 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Build Your Own Chili Mac Bowl",
+                "name": "Taco Beef",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Texas Style BBQ Chili Sauce with Beef",
+                "name": "Taco Beef Filling",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Refried Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1765,7 +2123,25 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Baked Macaroni & Cheese",
+                "name": "Shredded Lettuce",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Yellow Cheddar Cheese",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Salsa",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Diced Red Onion",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1777,18 +2153,19 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Diced Red Onion",
+                "name": "Soft Corn & Wheat Taco Shell",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
-              }
-            ]
-          },
-          {
-            "station": "Beverage",
-            "items": [
+              },
               {
-                "name": "Hot & Cold Beverages",
+                "name": "Taco Shells",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Cilantro",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1799,13 +2176,30 @@
             "station": "Dessert",
             "items": [
               {
-                "name": "Cornell Dairy Ice Cream",
+                "name": "Vegan Chocolate Cake",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
                 "name": "Pastries, Cakes & Desserts",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Cornell Dairy Ice Cream",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          },
+          {
+            "station": "DC Beverage",
+            "items": [
+              {
+                "name": "Hot & Cold Beverage Service",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1865,40 +2259,27 @@
             ]
           },
           {
+            "station": "Vegan/Vegetarian Offerings",
+            "items": [
+              {
+                "name": "BBQ Corn Jalapeno Tofu",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Roasted Sweet Potatoes",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              }
+            ]
+          },
+          {
             "station": "Grill",
             "items": [
               {
-                "name": "Build Your Own Chili Mac Bowl",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Texas Style BBQ Chili Sauce with Beef",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Diced Red Onion",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sour Cream",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Baked Macaroni & Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Jalapeno Peppers",
+                "name": "Taco Beef",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -1939,39 +2320,39 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.714136-05:00"
+    "scraped_at": "2026-12-08T08:45:27.230490-05:00"
   },
   {
     "name": "Cornell Dairy Bar",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.814288-05:00"
+    "scraped_at": "2026-12-08T08:45:27.330739-05:00"
   },
   {
     "name": "Crossings Caf\u00e9",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:31.914449-05:00"
+    "scraped_at": "2026-12-08T08:45:27.430969-05:00"
   },
   {
     "name": "Goldie's Caf\u00e9",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.014587-05:00"
+    "scraped_at": "2026-12-08T08:45:27.531177-05:00"
   },
   {
     "name": "Green Dragon",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.114740-05:00"
+    "scraped_at": "2026-12-08T08:45:27.631402-05:00"
   },
   {
     "name": "Hot Dog Cart",
@@ -1979,7 +2360,7 @@
     "status": "closed",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.214881-05:00"
+    "scraped_at": "2026-12-08T08:45:27.731566-05:00"
   },
   {
     "name": "Ice Cream Bike",
@@ -1987,7 +2368,7 @@
     "status": "closed",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.315014-05:00"
+    "scraped_at": "2026-12-08T08:45:27.831751-05:00"
   },
   {
     "name": "Jansen's Dining Room at Bethe House",
@@ -2000,25 +2381,7 @@
             "station": "Breakfast Station - Cold",
             "items": [
               {
-                "name": "Cheddar Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Green Onion",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Thick & Chunky Salsa",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sour Cream",
+                "name": "Non Dairy Whipped Topping",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2042,13 +2405,19 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Fresh Blueberries",
+                "name": "Fried Onions",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Non Dairy Whipped Topping",
+                "name": "Cilantro and Green Onion",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Blueberries",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2059,13 +2428,19 @@
             "station": "Bagel Bar/Cereal",
             "items": [
               {
+                "name": "Assorted Cereal",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
                 "name": "Bagels & Baked Goods",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Assorted Cereal",
+                "name": "Fresh Whole Fruit",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2076,13 +2451,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Pork Sausage Patty",
+                "name": "Pork Breakfast Sausage",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Oatmeal with Brown Sugar & Raisins",
+                "name": "Congee",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2093,13 +2468,13 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Roasted Cauliflower",
+                "name": "Roasted Roma Tomatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Roma Tomatoes",
+                "name": "Bok Choy",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2122,19 +2497,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Egg Patty Plain",
+                "name": "Fried Tofu with Pineapple & Chili Flakes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Home Fries",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Breakfast Sandwich",
+                "name": "Scrambled Eggs, Oyster Sauce & Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2151,7 +2520,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Low Fat Cottage Cheese",
+                "name": "Applesauce",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Cottage Cheese",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2163,19 +2538,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Sliced Peaches in Juice",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Applesauce",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Whole Fruit",
+                "name": "Mini Cinnamon Twists",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2187,7 +2550,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Mini Cinnamon Twist",
+                "name": "Sliced Peaches in Juice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2215,19 +2578,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Corn Chowder",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Steamed Jasmine Rice",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cornell Corn Chowder",
+                "name": "Cornell Vegan Tomato Bisque",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2273,13 +2624,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Korean BBQ Tofu",
+                "name": "Chicken Thigh  with General Tso Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "BBQ Chicken",
+                "name": "Glazed Tofu Steak",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2290,19 +2641,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Buttered Corn",
+                "name": "Sauteed Asian Vegetables",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sauteed Squash Medley",
+                "name": "Roasted Mushrooms",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Potatoes O'Brien",
+                "name": "Roasted Sweet Potatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2313,55 +2664,37 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Black Beans",
+                "name": "Simply Steamed Broccoli",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cilantro Rice",
+                "name": "Bread Sticks",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Tofu Fajita Filling",
+                "name": "Tomato Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "6\" Flour Tortilla Wrap",
+                "name": "Sundried Tomato Pesto Alfredo Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Jalapeno Pepper",
+                "name": "Caesar Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Bar - Fajitas Topping Salsa",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sour Cream",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cheddar Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "MSC Cod Fish Tacos",
+                "name": "Cheese Filled Tortellini",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2412,7 +2745,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Corn Chowder",
+                "name": "Cornell Vegan Tomato Bisque",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2464,13 +2797,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Sicilian Style Chicken Cacciatore",
+                "name": "Cauliflower Chickpea Provencale Stew",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Kale & Quinoa with Oven Roasted Tomatoes",
+                "name": "Chicken Alfredo Pasta",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2481,19 +2814,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Simply Steamed Fresh Cauliflower",
+                "name": "Garlic Green Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Simply Steamed Baby Carrots",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Zucchini",
+                "name": "Parmesan Roasted Red Potatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2504,31 +2837,19 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Bread Sticks",
+                "name": "Grilled Cheese Sandwich",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cooked Rigatoni Pasta",
+                "name": "Tuna Melt Grilled Cheese Sandwich",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pasta Alfredo",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Crushed Red Pepper Flakes",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Grated Parmesan Cheese",
+                "name": "Sweet Potato Fries",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2539,19 +2860,13 @@
             "station": "Pizza Station",
             "items": [
               {
-                "name": "Garlic Knots",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Pepperoni Pizza",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
                 "name": "Cheese Pizza",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Bacon",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2598,7 +2913,7 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.415353-05:00"
+    "scraped_at": "2026-12-08T08:45:27.932081-05:00"
   },
   {
     "name": "Jansen's Market",
@@ -2606,7 +2921,7 @@
     "status": "closed",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.515511-05:00"
+    "scraped_at": "2026-12-08T08:45:28.032299-05:00"
   },
   {
     "name": "Keeton House Dining Room",
@@ -2619,7 +2934,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Three Bean Chili",
+                "name": "Zuppa Di Verza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2646,6 +2961,12 @@
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
+              },
+              {
+                "name": "Panzanella Salad with Croutons",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
               }
             ]
           },
@@ -2653,13 +2974,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Cilantro Lime Chicken Thighs",
+                "name": "Fettuccine with Lentil Bolognese Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Black Bean Sweet Potato Burrito",
+                "name": "Fettuccine with Bolognese Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2670,31 +2991,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Fresh Salsa",
+                "name": "Squash & Tomato",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "6\" Flour Tortilla Wraps",
+                "name": "Grated Parmesan Cheese",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Calabacitas",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Simply Steamed Green Beans",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Chimichurri Rice",
+                "name": "Steamed Broccoli with Garlic Chili Oil",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2705,13 +3014,13 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Chilaquiles Bake",
+                "name": "Cellentani Pasta with Beans & Greens",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chimichurri Black Beans",
+                "name": "Roasted Mild Italian Sausage",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2722,7 +3031,7 @@
             "station": "Specialty Station",
             "items": [
               {
-                "name": "Mexican Style Fruit Salad",
+                "name": "Fried Ravioli Bowl",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2769,23 +3078,23 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.615690-05:00"
+    "scraped_at": "2026-12-08T08:45:28.132511-05:00"
   },
   {
     "name": "Mann Caf\u00e9",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.715843-05:00"
+    "scraped_at": "2026-12-08T08:45:28.232708-05:00"
   },
   {
     "name": "Martha's Caf\u00e9",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.815996-05:00"
+    "scraped_at": "2026-12-08T08:45:28.332911-05:00"
   },
   {
     "name": "Mattin's Caf\u00e9",
@@ -2793,7 +3102,7 @@
     "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:32.916148-05:00"
+    "scraped_at": "2026-12-08T08:45:28.433118-05:00"
   },
   {
     "name": "McCormick's Restaurant",
@@ -2801,7 +3110,7 @@
     "status": "closed",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.016288-05:00"
+    "scraped_at": "2026-12-08T08:45:28.533289-05:00"
   },
   {
     "name": "Morrison Dining",
@@ -2843,31 +3152,25 @@
             "station": "Global",
             "items": [
               {
-                "name": "Roasted Vegetables",
+                "name": "Ham, Bacon & Potato Breakfast Bake",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Greek Egg Scramble with Lentils & Feta",
+                "name": "S'mores Breakfast Oats",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Garlic & Lemon Potatoes",
+                "name": "Herb Roasted Zucchini & Tomatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
                 "name": "Hard Boiled Eggs",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Pork Sausage Patty",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2878,13 +3181,13 @@
             "station": "Iron Grill",
             "items": [
               {
-                "name": "Pancakes with Syrup",
+                "name": "Oatmeal with Brown Sugar & Raisins",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Oatmeal with Brown Sugar & Raisins",
+                "name": "French Toast Sticks",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2896,7 +3199,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Western Omelet with Cheese",
+                "name": "Roasted Vegetable Omelet",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2918,13 +3221,13 @@
             "station": "Wok",
             "items": [
               {
-                "name": "Lap Cheong Sausage & Egg Scramble",
+                "name": "Congee Bar",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Congee Bar",
+                "name": "Lap Cheong Sausage & Egg Scramble",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -2969,6 +3272,12 @@
             "station": "Desserts",
             "items": [
               {
+                "name": "Assorted Small Muffins",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
                 "name": "Assorted Mini Bagels",
                 "description": null,
                 "allergens": [],
@@ -2976,12 +3285,6 @@
               },
               {
                 "name": "Assorted Cereals",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Assorted Small Muffins",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3033,6 +3336,12 @@
             "station": "Salad",
             "items": [
               {
+                "name": "Flame Roasted Cut Corn",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
                 "name": "Assorted Salads, Veggies & Greens",
                 "description": null,
                 "allergens": [],
@@ -3063,19 +3372,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Berry Couscous Salad",
+                "name": "Greek Bulgur Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cucumber Tomato Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fire Seared Roasted Button Mushrooms",
+                "name": "Almond, Raspberry & Gorgonzola Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3086,13 +3389,13 @@
             "station": "Flat Top Grill",
             "items": [
               {
-                "name": "Cumin Roasted Chickpeas",
+                "name": "Chickpea Tagine",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Mujaddarah - Jordanian Rice & Lentils",
+                "name": "Steamed Jasmine Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3108,6 +3411,12 @@
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
+              },
+              {
+                "name": "Roasted Butternut Squash",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
               }
             ]
           },
@@ -3115,31 +3424,31 @@
             "station": "Global",
             "items": [
               {
-                "name": "Cornell Chicken Noodle Soup",
+                "name": "Fresh New England Sea Clam Chowder",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chicken Pot Pie",
+                "name": "Korean BBQ Chicken Thigh",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Tomato",
+                "name": "Chili Lime Street Corn",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Simply Steamed Fresh Cauliflower",
+                "name": "Coconut Jasmine Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Oven Roasted Potatoes",
+                "name": "Simply Steamed Green Beans & Carrots",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3150,7 +3459,7 @@
             "station": "Iron Grill",
             "items": [
               {
-                "name": "Customizable Iron Grill Stir-Fry",
+                "name": "Burger & Hot Dog Bar",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3178,13 +3487,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Pepperoni Pizza",
+                "name": "Mac & Cheese Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Margherita Pizza",
+                "name": "Pepperoni Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3198,81 +3507,28 @@
             ]
           },
           {
-            "station": "Kosher Station",
-            "items": [
-              {
-                "name": "Tuna Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Egg Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cucumber Tomato Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Chickpea Tagine",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Peruvian Roasted Chicken",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Roasted Sweet Potatoes",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Chocolate Chip Cookies",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Vegan Oatmeal Cranberry Cookie",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              }
-            ]
-          },
-          {
             "station": "Halal",
             "items": [
               {
-                "name": "Lamb Curry",
+                "name": "Roasted Chicken Quarters with Jus",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Simply Steamed Fresh Cauliflower",
+                "name": "Simply Steamed Green Beans & Carrots",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Tomato",
+                "name": "Mexican Street Corn",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Coconut Jasmine Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3283,13 +3539,19 @@
             "station": "Wok",
             "items": [
               {
-                "name": "Cornell Egg Drop Soup",
+                "name": "Tom Yum - Thai Hot & Sour Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "General Tso Tofu",
+                "name": "Steamed Jasmine Rice",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Thai Yellow Curry Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3299,9 +3561,14 @@
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
-              },
+              }
+            ]
+          },
+          {
+            "station": "Kosher",
+            "items": [
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Items Available on Request",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3415,19 +3682,25 @@
             "station": "Pizza",
             "items": [
               {
+                "name": "Mac & Cheese Pizza",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
                 "name": "Cheese Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Vegan Cheese Pizza",
+                "name": "Mac & Cheese Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Margherita Pizza",
+                "name": "Vegan Cheese Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3450,12 +3723,6 @@
             "station": "Fruit & Yogurt Bar",
             "items": [
               {
-                "name": "Assorted Salad Bar Toppings",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
                 "name": "Coconut Chia Seed Pudding",
                 "description": null,
                 "allergens": [],
@@ -3463,6 +3730,12 @@
               },
               {
                 "name": "Strawberry Banana Overnight Oats",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Assorted Salad Bar Toppings",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3509,19 +3782,19 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Berry Couscous Salad",
+                "name": "Greek Bulgur Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cucumber Tomato Salad",
+                "name": "Almond, Raspberry & Gorgonzola Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fire Seared Roasted Button Mushrooms",
+                "name": "Flame Roasted Cut Corn",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3532,13 +3805,19 @@
             "station": "Flat Top Grill",
             "items": [
               {
-                "name": "Mujaddarah - Jordanian Rice & Lentils",
+                "name": "Chickpea Tagine",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cumin Roasted Chickpeas",
+                "name": "Steamed Jasmine Rice",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Roasted Butternut Squash",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3561,31 +3840,31 @@
             "station": "Global",
             "items": [
               {
-                "name": "Rustic Farmstyle Herb Chicken",
+                "name": "Cuban Black Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Creamy Parmesan Polenta",
+                "name": "Cilantro Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Roma Tomatoes & Peppers",
+                "name": "Braised Pork",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Garlic Green Beans",
+                "name": "Flour Tortilla Wraps",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Rosemary Focaccia",
+                "name": "Calabacitas",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3596,7 +3875,7 @@
             "station": "Iron Grill",
             "items": [
               {
-                "name": "Customizable Iron Grill Stir-Fry",
+                "name": "Burger & Hot Dog Bar",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3624,13 +3903,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Pepperoni Pizza",
+                "name": "Mac & Cheese Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Margherita Pizza",
+                "name": "Pepperoni Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3647,49 +3926,7 @@
             "station": "Kosher Station",
             "items": [
               {
-                "name": "Tuna Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Egg Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cucumber Tomato Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Meatless Chick'n & Udon Stir-Fry",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sweet & Sour Chicken",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Steamed Jasmine Rice",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Chocolate Chip Cookies",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Vegan Oatmeal Cranberry Cookie",
+                "name": "Items Available on Request",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3700,25 +3937,31 @@
             "station": "Halal",
             "items": [
               {
-                "name": "Cod Oreganata",
+                "name": "Cilantro & Lime Chicken Thigh",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Garlic Green Beans",
+                "name": "Calabacitas",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Roma Tomatoes & Peppers",
+                "name": "Cuban Black Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Creamy Parmesan Polenta",
+                "name": "Cilantro Rice",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "White Corn Tortilla Shells",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3729,31 +3972,49 @@
             "station": "Wok",
             "items": [
               {
-                "name": "Chana Masala",
+                "name": "Spicy Gochujang Tofu & Vegetables",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chicken Tikka Masala",
+                "name": "Beef Bulgogi",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cucumber Tomato Salad",
+                "name": "Stir Fry Bean Sprouts",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Basmati Rice",
+                "name": "Red Leaf Lettuce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Raita - Yogurt Sauce",
+                "name": "Korean Braised Potatoes",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Kimchi",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Ssamjang Sauce",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sweet Ginger Sesame Glaze",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3841,7 +4102,7 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.116610-05:00"
+    "scraped_at": "2026-12-08T08:45:28.633594-05:00"
   },
   {
     "name": "North Star Dining Room",
@@ -3860,25 +4121,19 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Cornell Broccoli Cheddar Soup",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Cornell Escarole & Bean Soup",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Flavor Infused Water Station",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
                 "name": "Fruit & Yogurt Bar",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Vegetable Soup",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Cornell Bean & Bacon Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3895,13 +4150,19 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Cilantro & Lime Chicken",
+                "name": "Thai BBQ Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Polenta with Red Bean Salsa",
+                "name": "Massaman Yellow Curry Tofu",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Thai BBQ Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3912,19 +4173,25 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Calabacitas",
+                "name": "Tiger Roasted Carrots",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chili Roasted Cauliflower",
+                "name": "Stir Fried Cabbage with Red Peppers",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Ancho Chili Lime Brown Rice",
+                "name": "Vegan Thai Slaw Salad",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "White Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3935,31 +4202,43 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Grilled Cheese Sandwich",
+                "name": "Pancakes with Fruit Toppings & Syrup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Grilled Hot Dogs",
+                "name": "Scrambled Eggs",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Grilled Chicken Breast",
+                "name": "Western Scrambled Tofu",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "French Fries",
+                "name": "Fried Potato Puffs",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Grilled Vegetables",
+                "name": "Pork Sausage Patty",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Chef's Choice Seasonal Vegetable",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sausage Gravy & Biscuits",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3970,7 +4249,7 @@
             "station": "Al Forno",
             "items": [
               {
-                "name": "Dill Pickle Sheet Pizza",
+                "name": "Supreme Vegetable Sheet Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3982,7 +4261,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Pepperoni & Mushroom Sheet Pizza",
+                "name": "BBQ Chicken Sheet Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -3994,13 +4273,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Fettucine Chicken Alfredo",
+                "name": "Amatriciana Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pasta with Fresh Marinara",
+                "name": "Tortellini with Artichokes & Asiago",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4069,25 +4348,25 @@
             "station": "Wok/Asian Station",
             "items": [
               {
-                "name": "General Tso Tofu",
+                "name": "Chicken & Fermented Black Bean Stir-Fry",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Vegetable & Mei Fun Noodle Stir Fry",
+                "name": "Vegetable Lo Mein",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sesame & Soy Bok Choy Stir-Fry",
+                "name": "Szechuan Green Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Steamed Brown Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4218,15 +4497,15 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.216861-05:00"
+    "scraped_at": "2026-12-08T08:45:28.733935-05:00"
   },
   {
     "name": "Novick's Caf\u00e9",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.317027-05:00"
+    "scraped_at": "2026-12-08T08:45:28.834162-05:00"
   },
   {
     "name": "Okenshields",
@@ -4239,7 +4518,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Chicken & Rice Soup",
+                "name": "Vegan Chunky Tomato Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4251,12 +4530,6 @@
             "items": [
               {
                 "name": "Harvest Salad Bar",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Chicken Breast",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4446,13 +4719,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Baked Ziti Marinara",
+                "name": "Vegan Potato Onion Pierogies",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chicken Parmesan",
+                "name": "Ancho Peach BBQ Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4463,19 +4736,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Roasted Cauliflower",
+                "name": "Rice Pilaf",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Broccoli",
+                "name": "Steamed Green Beans & Carrots",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Papas Bravas - Spicy Potatoes",
+                "name": "Chef's Choice Seasonal Vegetable",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4486,73 +4759,37 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Mediterranean Pita Buffet",
+                "name": "Scrambled Eggs",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pita Bread",
+                "name": "Western Scrambled Eggs with Cheese",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Gyro Smashburgers",
+                "name": "Turkey Breakfast Sausage",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Falafel",
+                "name": "Home Fries",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Plain Hummus",
+                "name": "Roasted Button Mushrooms",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Lemon Rice",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Tzatziki Sauce",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Diced Tomato",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Crumbled Feta Cheese",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sliced Black Olives",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Kens Essentials Greek Dressing",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Shredded Lettuce",
+                "name": "Pancake Bar with Fruit Toppings & Syrups",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4569,7 +4806,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "BBQ Chicken Bacon Ranch Sheet Pizza",
+                "name": "Pepperoni Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4580,25 +4817,19 @@
             "station": "Wok/Asian Station",
             "items": [
               {
-                "name": "Cornell Egg Drop Soup",
+                "name": "Hot & Sour Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed Jasmine Rice",
+                "name": "Vegetable Fried Rice with Egg",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Tofu & Vegetable Stir Fry",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Thai Spicy Basil Pork",
+                "name": "Massaman Chicken Curry",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4620,13 +4851,13 @@
             "station": "Dessert",
             "items": [
               {
-                "name": "Create Your Own Waffle",
+                "name": "Dessert Bars",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Dessert Bars",
+                "name": "Create Your Own Waffle",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4661,7 +4892,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Chicken & Rice Soup",
+                "name": "Cornell Corn Chowder",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4678,7 +4909,19 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Chickpea & Cilantro Salad",
+                "name": "Saiy Minted Barley Salad",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Fruit Salad",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Whole Fruit",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4694,18 +4937,6 @@
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Whole Fruit",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Fruit Salad",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
               }
             ]
           },
@@ -4713,13 +4944,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Vegan Chili",
+                "name": "Ratatouille with Tofu",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Roasted Turkey with Gravy",
+                "name": "Montego Bay Grilled Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4730,19 +4961,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Roasted Potatoes",
+                "name": "Yellow Rice & Black Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Garlic Green Beans",
+                "name": "Herb Roasted Zucchini & Tomatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Simply Steamed Broccoli",
+                "name": "Steamed Vegetable Melange",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4759,7 +4990,7 @@
                 "dietary_prefs": []
               },
               {
-                "name": "BBQ Chicken Bacon Ranch Sheet Pizza",
+                "name": "Sausage, Pepper, Onion & Mushroom Pizza",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4770,19 +5001,19 @@
             "station": "Wok/Asian Station",
             "items": [
               {
+                "name": "Wok Vegetables with Ginger",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
                 "name": "Steamed Jasmine Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Tofu & Vegetable Stir Fry",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Wok Breaded Chicken Orange",
+                "name": "Chicken Udon Stir Fry",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4793,49 +5024,19 @@
             "station": "Specialty Station",
             "items": [
               {
-                "name": "Indian Style Potatoes & Chickpeas",
+                "name": "Farfalle Pasta",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Curried Chickpeas",
+                "name": "Chicken & Broccoli Alfredo Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Diced Fried Potatoes",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Tamarind Chutney",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Diced Tomato",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Plain Greek Yogurt",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Sweet Red Onions",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Cilantro",
+                "name": "Marinara Sauce",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4863,12 +5064,6 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Fresh Baked Cookies",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
                 "name": "Dessert Bars",
                 "description": null,
                 "allergens": [],
@@ -4885,6 +5080,12 @@
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Baked Cookies",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
               }
             ]
           }
@@ -4894,7 +5095,7 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.417389-05:00"
+    "scraped_at": "2026-12-08T08:45:28.934491-05:00"
   },
   {
     "name": "Risley Dining Room",
@@ -4907,7 +5108,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Vegan Tomato Bisque",
+                "name": "Cornell Potato Leek Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4919,12 +5120,6 @@
             "items": [
               {
                 "name": "Salad Bar",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Fruit Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4943,6 +5138,12 @@
               },
               {
                 "name": "Sesame & Herb Baked Tofu",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Fruit Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4971,13 +5172,13 @@
             "station": "Mexican Station",
             "items": [
               {
-                "name": "Nacho Chip & Cheese Platter",
+                "name": "Nacho Toppings Bar",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Nacho Toppings Bar",
+                "name": "Nacho Chip & Cheese Platter",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -4988,13 +5189,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Baked Chicken with Fall Apples",
+                "name": "Cheese & Bean Enchilada",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pasta with Artichokes & Asiago",
+                "name": "Shredded Chicken Mole",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5005,19 +5206,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Green Beans with Roasted Shallots",
+                "name": "Sauteed Eggplant, Habanero & Leeks",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed California Vegetables",
+                "name": "Simply Broccoli Beans Carrots & Peppers",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Brown Rice Pilaf",
+                "name": "Mexican Corn",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5028,13 +5229,13 @@
             "station": "Grill",
             "items": [
               {
-                "name": "GF Vegan Grilled Cheeze",
+                "name": "Beef Tostada",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "GF Bruschetta Grilled Cheese",
+                "name": "Bean Tostada",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5045,49 +5246,61 @@
             "station": "Wok/Asian Station",
             "items": [
               {
-                "name": "Customized Noodle Bowls",
+                "name": "Sesame Vinaigrette",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Mei Fun Rice Noodles",
+                "name": "Fresh Lime Wedges",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pickled Bean Sprout & Carrot Salad",
+                "name": "Roasted Mushrooms",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Baked Tofu",
+                "name": "Sliced Green Onion",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Tamari Egg",
+                "name": "Pickled Carrot & Daikon Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Asian Chicken Thighs",
+                "name": "Sriracha Mayo",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fragrant Vegetable Pho Broth",
+                "name": "Steamed Edamame",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Customized Noodle Bowl Toppings",
+                "name": "Sesame Tofu",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sesame Chicken",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sesame Rice Bowl",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5138,13 +5351,13 @@
             "station": "Dessert",
             "items": [
               {
-                "name": "Cornell Dairy Ice Cream",
+                "name": "Assorted Desserts",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Assorted Desserts",
+                "name": "Cornell Dairy Ice Cream",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5161,7 +5374,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Cornell Vegan Tomato Bisque",
+                "name": "Cornell Potato Leek Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5173,12 +5386,6 @@
             "items": [
               {
                 "name": "Salad Bar",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Fresh Fruit Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5197,6 +5404,12 @@
               },
               {
                 "name": "Sesame & Herb Baked Tofu",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fresh Fruit Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5225,13 +5438,13 @@
             "station": "Mexican Station",
             "items": [
               {
-                "name": "Nacho Chip & Cheese Platter",
+                "name": "Nacho Toppings Bar",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Nacho Toppings Bar",
+                "name": "Nacho Chip & Cheese Platter",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5242,13 +5455,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Pesto Cream Pasta",
+                "name": "Vegan Spicy Dominican Sancocho Stew",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Cod Oreganata",
+                "name": "Tacos Al Pastor - Pork & Pineapple",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5259,19 +5472,19 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Simply Steamed Broccoli",
+                "name": "Sauteed Zucchini",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Sauteed Squash Medley",
+                "name": "Simply Steamed Cauliflower",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Parmesan Roasted Red Potatoes",
+                "name": "Roasted Sweet Potatoes",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5282,13 +5495,13 @@
             "station": "Grill",
             "items": [
               {
-                "name": "GF Vegan Grilled Cheeze",
+                "name": "Bean Tostada",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "GF Bruschetta Grilled Cheese",
+                "name": "Beef Tostada",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5299,43 +5512,61 @@
             "station": "Wok/Asian Station",
             "items": [
               {
-                "name": "Customized Noodle Bowl Toppings",
+                "name": "Sesame Vinaigrette",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Mei Fun Rice Noodles",
+                "name": "Steamed Edamame",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Pickled Bean Sprout & Carrot Salad",
+                "name": "Pickled Carrot & Daikon Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Baked Tofu",
+                "name": "Sliced Green Onion",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Tamari Egg",
+                "name": "Roasted Mushrooms",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Asian Chicken Thighs",
+                "name": "Fresh Lime Wedges",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Fragrant Vegetable Pho Broth",
+                "name": "Sriracha Mayo",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sesame Rice Bowl",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sesame Chicken",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Sesame Tofu",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5399,7 +5630,7 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.517587-05:00"
+    "scraped_at": "2026-12-08T08:45:29.034812-05:00"
   },
   {
     "name": "Rose House Dining Room",
@@ -5412,7 +5643,7 @@
             "station": "Soup",
             "items": [
               {
-                "name": "Kettle Cuisine Hungarian Mushroom Soup",
+                "name": "Kettle Cuisine Chicken Tortilla Soup",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5488,13 +5719,13 @@
                 "dietary_prefs": []
               },
               {
-                "name": "Sesame Marinated Tofu",
+                "name": "Tuna Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Vinaigrette Marinated Tuna Salad",
+                "name": "Sesame Marinated Tofu",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5505,13 +5736,13 @@
             "station": "Chef's Table",
             "items": [
               {
-                "name": "Korean BBQ Fried Tofu",
+                "name": "Chili Lime Tofu",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Asian Beef",
+                "name": "Ancho Chili Spice Chicken Thigh",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5522,31 +5753,25 @@
             "station": "Chef's Table - Sides",
             "items": [
               {
-                "name": "Red Leaf Lettuce",
+                "name": "Lime Cilantro Black Beans",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Kimchi",
+                "name": "Simply Carrots Corn Peas & Bean Blend",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed California Vegetables",
+                "name": "Ancho Chili Lime Brown Rice",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Steamed Jasmine Rice",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Korean Ssamjang Sauce",
+                "name": "Hard & Soft Taco Shells & Toppings",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5557,31 +5782,7 @@
             "station": "Grill",
             "items": [
               {
-                "name": "Roasted Garlic Naan",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Chana Masala",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Dal Makhani - Spiced Lentils & Cream",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Tamarind Chutney",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
-                "name": "Tropical Mango Chutney",
+                "name": "Birria Ramen Bowl",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5592,7 +5793,25 @@
             "station": "Specialty Station",
             "items": [
               {
-                "name": "Blueberry Banana Smoothie",
+                "name": "Contigo 1 lb Y Corn Round",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Cheddar Cheese Sauce",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Diced Tomato",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Homestyle Guacamole",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5639,7 +5858,7 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.617818-05:00"
+    "scraped_at": "2026-12-08T08:45:29.135095-05:00"
   },
   {
     "name": "Rusty's",
@@ -5647,7 +5866,7 @@
     "status": "closed",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.717975-05:00"
+    "scraped_at": "2026-12-08T08:45:29.235287-05:00"
   },
   {
     "name": "Straight from the Market",
@@ -5671,19 +5890,19 @@
             "station": "Composed Salads & Market Greens",
             "items": [
               {
-                "name": "Fresh Berry Medley",
-                "description": null,
-                "allergens": [],
-                "dietary_prefs": []
-              },
-              {
                 "name": "Arugula Beet Radish & Goat Cheese Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Citrus Herb & Garlic Marinated Olives",
+                "name": "Fresh Berry Medley",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Tomato & Fresh Mozzarella Salad",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5694,19 +5913,19 @@
             "station": "Entrees - Chef Inspired",
             "items": [
               {
-                "name": "Shakshuka",
+                "name": "Smoked Gouda Macaroni & Cheese",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Peruvian Marinated Tofu",
+                "name": "Sweet & Tangy Pulled Pork",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Peruvian Roasted Chicken & Green Sauce",
+                "name": "Fried Popcorn Chicken",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5717,13 +5936,43 @@
             "station": "Distinctive Side Dishes",
             "items": [
               {
-                "name": "Roasted Local Finger Lakes Potatoes",
+                "name": "Chili Roasted Edamame",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
               },
               {
-                "name": "Chef's Choice Seasonal Vegetable",
+                "name": "Roasted Broccoli",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Roasted Corn & Jalapeno Peppers",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Lime Sriracha Mayo",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Fried Onions",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Diced Tomato",
+                "description": null,
+                "allergens": [],
+                "dietary_prefs": []
+              },
+              {
+                "name": "Green Onion",
                 "description": null,
                 "allergens": [],
                 "dietary_prefs": []
@@ -5736,14 +5985,14 @@
     "status": "open",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.818152-05:00"
+    "scraped_at": "2026-12-08T08:45:29.335536-05:00"
   },
   {
     "name": "Trillium",
     "meals": [],
-    "status": "closed",
+    "status": "open_no_menu",
     "source": "cornell",
     "university": "cornell",
-    "scraped_at": "2026-12-07T07:17:33.918306-05:00"
+    "scraped_at": "2026-12-08T08:45:29.435761-05:00"
   }
 ]
